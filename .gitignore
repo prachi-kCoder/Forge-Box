@@ -1,0 +1,40 @@
+# Build outputs
+/bin/
+
+# Container rootfs
+/rootfs/
+
+# Local runtime state
+/.forgebox/
+
+# Go test binaries
+*.test
+
+# Optional
+*.log
+*.out
+*.exe
+
+/offline-assets/
+*.tar.gz
+*.img
+*.qcow2
+*.iso
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Releases
+*.zip
+*.sha256
+
+
+/offline-toolchain/
+
+# Logs
+*.log
